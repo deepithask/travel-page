@@ -1,0 +1,49 @@
+
+body{
+    background-image:url("blueabout.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.sub{
+    display:inline;
+}
+.topic{
+    color:black;
+    font-style: italic;
+    text-align: center;
+}
+.taj{
+    margin-left: 22%;
+}
+.bali{
+   margin-left: 10%;
+}
+.london{
+    margin-top: 5%;
+    margin-left: 22%;
+}
+.kuala{
+    margin-left:10% ;
+}
+.head{
+    margin-left:30% ;
+    font-style: italic;
+    color: rgb(167, 16, 173);
+}
+.para1{
+    margin-left:15%;
+}
+.para2{
+    margin-left: 15%;
+}
+.contact{
+    margin-left: 15%;
+    margin-top: 5%;
+    font-size: large;
+    color: white;
+}
+
+
+
+
+

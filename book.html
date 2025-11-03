@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="book.css">
+    <link rel="stylesheet" href="home.html">
+    <link rel="'stylesheet" href="explore.html">
+     <link rel="stylesheet" href="about.html">
+    <link rel="stylesheet" href="destination.html">
+
+
+</head>
+<body>
+    <nav style="padding-top: 0px; background-color:white">
+    <li class="sub" ><a href="explore.html" style="text-decoration: none;color: black;">EXPLORE WITH US</a></li> 
+    <li class="sub"><a href="home.html" style="text-decoration: none; padding-left:500px;color: black;">HOME</a></li>
+    <li class="sub"><a href="about.html" style="text-decoration: none;padding-left: 20px;color: black;">ABOUT</a></li>
+    <li class="sub"><a href="destination.html" style="text-decoration: none;padding-left: 19px;color: black;">DESTINATION</a></li>
+    <li class="sub"><a href="book.html" style="text-decoration: none;padding-left: 19px;color: black;">BOOK</a></li>
+    </nav>
+    <h1 class="head1">Explore With Us</h1>
+    <h2 class="head2">BOOK NOW!</h2>
+    <h3 class="qu">Your dream destination is just one click away.Book now and let the journey begin!</h3>
+    <form>
+        <label class="name">Name of the person:</label>
+        <input type="text" id="name" placeholder="Name" ><br><br>
+        <label class="num">Number Of Persons:</label>
+        <input type="numbers" id="num" placeholder=" Persons "><br><br>
+        <label class="num">Number of Children: </label>
+        <input type="text" id="num" placeholder="Children"><br><br>
+        <label class="num">Choose your location:</label>
+        <input type="text" placeholder="Destination"><br><br>
+        <label class="num">Number of Days:</label>
+        <select name="numbers" id="num">
+            <option value="2 "> 2 days</option>
+            <option value="3 ">3 days</option>
+            <option value="4 ">4 days</option>
+            <option value="5 ">5 days</option>
+            <option value="more than5">more than 5 days</option>
+        </select><br><br>
+        <label class="food">Type of Food:</label>
+        <select name="food">
+            <option value="Vegetarian">Vegetarian</option>
+            <option value="Non-Vegetarian">Non-Vegetarian</option>
+        </select><br><br>
+        <label class="num">Mode of Transportation:</label>
+        <select name="transp">
+            <option value="bus">BUS</option>
+            <option value="train">TRAIN</option>
+            <option value="flight">FLIGHT</option>
+        </select><br><br>
+        <label class="num" >Mode of Transaction:</label>
+        <select name="text">
+            <option value="upi">UPI</option>
+            <option value="cre">CREDIT CARD</option>
+            <option value="debi">DEBIT CARD</option>
+        </select><br><br>
+        <div class="bot">
+        <input type="checkbox" id="cond" name="cond">
+        <label;">I Agree to the terms and condition</label><br><br>
+        <button class="bo">BOOK NOW</button>
+        </div>
+    </form>
+</body>
+</html>

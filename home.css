@@ -1,0 +1,23 @@
+.sub{
+    display: inline;
+    color: aliceblue;
+}
+body{
+    background-image: url("as.webp");
+    background-repeat:no-repeat ;
+    background-size: cover;
+}
+.topic{
+    color:black;
+    font-style: italic;
+    text-align: center;
+}
+.para1{
+    padding-left: 19%;
+}
+.but1{
+    margin-left: 45%;
+    border-color: rgb(52, 174, 211);
+    color: black;
+}
+

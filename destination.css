@@ -1,0 +1,60 @@
+.sub{
+    display: inline;
+}
+body{
+    background-image: url("des.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+nav{
+    position: sticky;
+    top: 0;
+}
+.topic{
+    text-align: center;
+    font-style: italic;
+}
+.taj{
+    margin-left: 22%;
+}
+.bali{
+   margin-left: 10%;
+}
+.london{
+    margin-top: 5%;
+    margin-left: 22%;
+}
+.bangkok{
+    margin-left:10% ;
+}
+.cambodia{
+    margin-left: 22%;
+    margin-top: 5%;
+}
+.dubai{
+    margin-left:10% ;
+}
+.eiffel{
+    margin-left:22% ;
+    margin-top: 5%;
+}
+.phuket{
+    margin-left: 10%;
+}
+.kuala{
+    margin-left: 22%;
+    margin-top: 5%;
+}
+.canada{
+    margin-left: 10%;
+}
+.dest{
+    margin-left:30%;
+}
+.lab{
+    margin-left: 19%;
+    color: azure;
+    font-size:x-large;
+}
+
+

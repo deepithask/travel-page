@@ -1,0 +1,36 @@
+.sub{
+    display: inline;
+}
+body{
+    background-image: url("book.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.head1{
+    text-align: center;
+    font-style: italic;
+}
+.head2{
+       text-align: center;
+}
+.qu{
+    margin-left: 20%;
+}
+.name{
+    margin-left: 35%;
+
+}
+.num{
+    margin-left: 35%;
+}
+.food{
+    margin-left: 35%;
+}
+.bot{
+    margin-left: 35%;
+}
+.bo{
+    margin-left:15%;
+    border-color: aqua;
+    border-radius: 15px;
+}
